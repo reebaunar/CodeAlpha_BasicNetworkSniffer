@@ -6,4 +6,3 @@ def packet_callback(packet):
 print("Starting packet capture...")
 
 sniff(prn=packet_callback, store=False)
-git init
